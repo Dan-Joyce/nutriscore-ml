@@ -13,6 +13,23 @@ L'application permet à un utilisateur de renseigner les valeurs nutritionnelles
 - la probabilité associée à chaque classe ;
 - une interprétation spécifique lorsque le produit se situe à la frontière entre deux classes.
 
+## Aperçu de l’application
+
+L’application Streamlit permet de saisir les caractéristiques nutritionnelles d’un produit, d’obtenir une prédiction du Nutri-Score et d’analyser le niveau de confiance du modèle.
+
+### Saisie des caractéristiques nutritionnelles
+
+![Formulaire de saisie de l'application Streamlit](assets/streamlit_form.png)
+
+### Prédiction et niveau de confiance
+
+![Prédiction du Nutri-Score et niveau de confiance](assets/streamlit_prediction.png)
+
+### Analyse des probabilités par classe
+
+![Visualisation des probabilités par classe](assets/streamlit_probabilities.png)
+
+
 ## Objectifs
 
 - Nettoyer et préparer un jeu de données nutritionnelles réel.
